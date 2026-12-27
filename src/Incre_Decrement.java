@@ -20,5 +20,15 @@ public class Incre_Decrement {
           i++;
           i++;
         System.out.println(i);
+
+
+        int s=1;
+        ++s;
+        s++;
+        ++s;
+        System.out.println(s);
+        int u = s++ + --s + ++s + s--;
+        System.out.println(u);
+
     }
 }
